@@ -17,14 +17,14 @@ body {
   margin: 0;
   background: #fafafa;
   color: var(--text);
-  font: 14px/1.6 "Noto Sans KR", system-ui, sans-serif;
+  font: 13px/1.55 "Noto Sans KR", system-ui, sans-serif;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
 main {
-  width: min(100%, 672px);
+  width: min(100%, 640px);
   margin-inline: auto;
-  padding: 14px 16px 0;
+  padding: 10px 13px 0;
   background: #fff;
   border: 1px solid #e2e2e2;
   border-radius: 16px;
@@ -35,11 +35,11 @@ header strong { font-size: 17px; font-weight: 750; }
 header span, .meta, #version, article p, footer { color: var(--secondary); font-size: 13px; }
 section { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .intro { padding-top: 9px; text-align: left; }
-.intro h1 { font-size: 18px; line-height: 1.45; margin: 0 0 8px; }
+.intro h1 { font-size: 16px; line-height: 1.45; margin: 0 0 8px; }
 .intro p { margin: 5px 0; }
 .intro > p:first-of-type { color: var(--secondary); }
-h2 { font-size: 16px; margin: 0 0 9px; }
-h3 { font-size: 14px; margin: 0; font-weight: 550; }
+h2 { font-size: 14px; margin: 0 0 9px; }
+h3 { font-size: 13px; margin: 0; font-weight: 500; }
 p { margin: 4px 0; }
 .button, button {
   background: var(--accent);
@@ -68,9 +68,9 @@ p { margin: 4px 0; }
 }
 .intro .release-summary p { margin: 2px 0; }
 .features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
-article { border: 1px solid var(--line); border-radius: 11px; padding: 10px 11px; }
+article { border: 1px solid var(--line); border-radius: 11px; padding: 8px 10px; }
 article i { display: block; font: 700 16px/1.2 system-ui; color: var(--mark); }
-article p { margin: 2px 0 0; line-height: 1.4; }
+article p { margin: 2px 0 0; font-size: 12px; line-height: 1.4; }
 .gallery { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; }
 figure { flex: 0 0 min(55vw, 9rem); margin: 0; scroll-snap-align: start; }
 figure img { display: block; width: 100%; border-radius: 9px; border: 1px solid var(--line); }
@@ -90,11 +90,11 @@ summary::after {
   transform: rotate(45deg);
 }
 details[open] summary::after { transform: translateY(3px) rotate(225deg); }
-details p, details ol, details ul { font-size: 13px; }
+details p, details ol, details ul { font-size: 12px; }
 .contact { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 footer { text-align: center; padding: 14px 0 9px; }
 :focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
-@media (max-width: 672px) {
+@media (max-width: 640px) {
   main { border: 0; border-radius: 0; }
 }
 @media (max-width: 270px) {
