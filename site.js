@@ -43,9 +43,7 @@ for (const shot of window.bbonyScreenshots ?? []) {
   image.src = shot.src;
   image.alt = shot.label;
   image.loading = "lazy";
-  const label = document.createElement("figcaption");
-  label.textContent = shot.label;
-  card.append(image, label);
+  card.append(image);
   gallery.append(card);
 }
 document.querySelector("#screenshots").hidden = gallery.children.length === 0;

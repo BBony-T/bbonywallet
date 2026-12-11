@@ -74,7 +74,6 @@ article p { margin: 2px 0 0; font-size: 12px; line-height: 1.4; }
 .gallery { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; }
 figure { flex: 0 0 min(55vw, 9rem); margin: 0; scroll-snap-align: start; }
 figure img { display: block; width: 100%; border-radius: 9px; border: 1px solid var(--line); }
-figcaption { padding-top: 3px; color: var(--secondary); }
 details { padding: 0; }
 summary { list-style: none; position: relative; padding: 9px 22px 9px 0; cursor: pointer; }
 summary::-webkit-details-marker { display: none; }
